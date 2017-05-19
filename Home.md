@@ -1,6 +1,6 @@
 #Using MouseSwapper
 
-![Main GUI Form](Build/Screenshot.png)
+![Main GUI Form](https://github.com/WelloSoft/MouseSwapper/raw/master/Build/Screenshot.png)
 
 MouseSwapper have very simple GUI. To activate it, simply Hit `Activate` to apply the effects and configure them by checkboxes below it. It activates automatically upon launch.
 
